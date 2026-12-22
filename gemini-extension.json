@@ -1,7 +1,7 @@
 {
   "name": "tehprof-dialogs",
-  "version": "1.15.1",
-  "description": "Work with your TehProf Dialogs inbox — WhatsApp, Telegram, MAX and phone calls — from Gemini: who is waiting, whom to call back, draft replies and update the CRM, with every outgoing action confirmed by you.",
+  "version": "1.15.2",
+  "description": "Work with your TehProf Dialogs inbox — WhatsApp, Telegram, MAX and phone calls — from Gemini: who is waiting, whom to call back, draft replies and update the CRM, with outgoing actions confirmed by you unless an owner or admin lets one sales connection send on its own.",
   "mcpServers": {
     "tehprof-dialogs": {
       "url": "https://dialogs.tehprof.kz/mcp",

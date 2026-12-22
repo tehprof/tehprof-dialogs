@@ -1,0 +1,15 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "TehProf Dialogs",
+  "description": "MCP server and client setup for TehProf Dialogs: WhatsApp, Telegram and MAX chats and calls linked to Bitrix24, amoCRM/Kommo and 1C.",
+  "folders": [],
+  "excludeFiles": [
+    "icon.png"
+  ],
+  "rules": [
+    "The MCP endpoint is https://dialogs.tehprof.kz/mcp, transport Streamable HTTP, sign-in with OAuth; no API key.",
+    "A TehProf Dialogs account is required.",
+    "A message to a customer is sent only after the user confirms the exact text.",
+    "The Gateway API (https://dialogs.tehprof.kz/api/v1/gw/) is separate from MCP and uses its own Bearer key."
+  ]
+}

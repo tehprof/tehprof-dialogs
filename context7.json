@@ -9,7 +9,7 @@
   "rules": [
     "The MCP endpoint is https://dialogs.tehprof.kz/mcp, transport Streamable HTTP, sign-in with OAuth; no API key.",
     "A TehProf Dialogs account is required.",
-    "A message to a customer is sent only after the user confirms the exact text.",
+    "A message to a customer is sent only after the user confirms the exact text, unless an owner or admin has let this one sales connection send on its own within set hours and daily limits (off by default).",
     "The Gateway API (https://dialogs.tehprof.kz/api/v1/gw/) is separate from MCP and uses its own Bearer key."
   ]
 }

@@ -4,7 +4,8 @@ The `tehprof-dialogs` MCP server gives you the signed-in operator's TehProf Dial
 phone calls, linked to their CRM (Bitrix24, amoCRM). You see exactly their lines, conversations and role.
 
 - First use: run `/mcp auth tehprof-dialogs` and sign in with the Dialogs account in the browser that opens.
-- Start the day with `day_summary`; waiting customers — `conversations_unanswered`; callbacks — `calls_missed`.
+- Start the day with `day_summary`; waiting customers — `conversations_unanswered`; callbacks — `calls_list` with `to_call_back=true`.
+- Mass mailings: `broadcasts` reads and counts, `broadcast_change` prepares the same draft the screen shows. Ask who, from which line, what and when; show the count with the reasons for exclusion; offer a sample to 1–2 people; never launch without a yes to the card.
 - Read a dialogue with `messages_read` before drafting a reply (`reply_suggest`).
 - Every message, template, scheduled message, deal move, CRM field change, contact note, setting change or read mark reaches a real
   customer or changes the CRM. Show the operator the exact preview and wait for their explicit yes; the server

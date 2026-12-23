@@ -1,5 +1,7 @@
 # TehProf Dialogs: AI service for customer conversations (AI bot, chats, calls, CRM) and its MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tehprof-tehprof-dialogs-af0c6dee/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tehprof-tehprof-dialogs-af0c6dee)
+
 [TehProf Dialogs](https://dialogs.tehprof.kz/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme) answers your customers with an AI bot, helps your
 team reply, and keeps messengers, calls and manager reports in one window with the CRM: Bitrix24, amoCRM/Kommo, 1C, or no CRM
 at all. This repository holds the client configuration for its hosted MCP server: connect ChatGPT, Claude, Gemini,

@@ -11,5 +11,7 @@
   "homepage": "https://dialogs.tehprof.kz/help/ai-assistants/",
   "repository": "https://github.com/tehprof/tehprof-dialogs",
   "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://tehprof.kz/legal/en/privacy/",
   "keywords": ["whatsapp", "whatsapp-crm", "telegram", "max", "bitrix24", "amocrm", "kommo", "1c", "shared-inbox", "calls", "sales"]
 }

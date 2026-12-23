@@ -1,0 +1,15 @@
+{
+  "name": "tehprof",
+  "description": "Plugins by TehProf.kz for customer conversations, calls and CRM",
+  "owner": {
+    "name": "TehProf.kz",
+    "email": "sale@tehprof.kz"
+  },
+  "plugins": [
+    {
+      "name": "tehprof-dialogs",
+      "source": "./",
+      "description": "WhatsApp, Telegram, MAX chats and calls with your CRM: who is waiting, whom to call back, who is ready to buy, manager reports"
+    }
+  ]
+}

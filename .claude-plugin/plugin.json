@@ -1,0 +1,15 @@
+{
+  "name": "tehprof-dialogs",
+  "displayName": "TehProf Dialogs",
+  "version": "1.15.2",
+  "description": "WhatsApp, Telegram, MAX chats and calls with your CRM (Bitrix24, amoCRM/Kommo, 1C): who is waiting, whom to call back, which customers are ready to buy, manager reports. Messages go out after you confirm, unless an owner or admin lets one sales connection send on its own.",
+  "author": {
+    "name": "TehProf.kz",
+    "email": "sale@tehprof.kz",
+    "url": "https://tehprof.kz/"
+  },
+  "homepage": "https://dialogs.tehprof.kz/help/ai-assistants/",
+  "repository": "https://github.com/tehprof/tehprof-dialogs",
+  "license": "MIT",
+  "keywords": ["whatsapp", "whatsapp-crm", "telegram", "max", "bitrix24", "amocrm", "kommo", "1c", "shared-inbox", "calls", "sales"]
+}

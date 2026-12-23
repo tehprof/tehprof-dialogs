@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "TehProf Dialogs",
-  "description": "MCP server and client setup for TehProf Dialogs: WhatsApp, Telegram and MAX chats and calls linked to Bitrix24, amoCRM/Kommo and 1C.",
+  "description": "MCP server and client setup for TehProf Dialogs, an AI service for customer conversations: AI bot, messengers, calls and manager reports linked to Bitrix24, amoCRM/Kommo and 1C.",
   "folders": [],
   "excludeFiles": [
     "icon.png"

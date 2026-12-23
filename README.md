@@ -41,6 +41,14 @@ Add it from the [Claude connector directory](https://claude.ai/directory/connect
 claude mcp add --transport http tehprof-dialogs https://dialogs.tehprof.kz/mcp
 ```
 
+Or install the plugin: the same server plus five ready roles (daily digest, find customers ready to buy, reply to a
+customer, sales team report, end of day). Claude picks the right one from an ordinary question.
+
+```
+/plugin marketplace add tehprof/tehprof-dialogs
+/plugin install tehprof-dialogs@tehprof
+```
+
 ## ChatGPT
 
 Find **TehProf Dialogs** among the ChatGPT apps and connect it.

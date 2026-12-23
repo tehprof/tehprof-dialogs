@@ -98,7 +98,8 @@ The Gateway API sends messages and templates, delivers signed webhooks and works
 It is separate from the MCP server and uses its own key.
 [Gateway API guide](https://dialogs.tehprof.kz/help/gateway-api/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme) ·
 [Calls API](https://dialogs.tehprof.kz/help/calls-api/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme) ·
-[OpenAPI schema](https://dialogs.tehprof.kz/api/v1/gw/schema/)
+[OpenAPI schema](https://dialogs.tehprof.kz/api/v1/gw/schema/) ·
+[Ready bot examples: n8n, Python, Node.js, curl](https://github.com/tehprof/tehprof-dialogs-api-examples)
 
 ## Prices
 

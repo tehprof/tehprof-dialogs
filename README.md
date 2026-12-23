@@ -1,9 +1,9 @@
-# TehProf Dialogs: WhatsApp, Telegram and MAX chats and calls in Bitrix24, amoCRM/Kommo and 1C (MCP server)
+# TehProf Dialogs: AI service for customer conversations (AI bot, chats, calls, CRM) and its MCP server
 
-[TehProf Dialogs](https://dialogs.tehprof.kz/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme) connects a company's WhatsApp, Telegram and MAX lines to its
-CRM. Chats and calls appear in the client card of Bitrix24, amoCRM/Kommo, 1C and other CRMs, or in the TehProf Dialogs
-workspace without a CRM. This repository holds the client configuration for its hosted MCP server: connect ChatGPT,
-Claude, Gemini, VS Code (GitHub Copilot), Cursor, Codex or any other MCP client to your inbox.
+[TehProf Dialogs](https://dialogs.tehprof.kz/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme) answers your customers with an AI bot, helps your
+team reply, and keeps messengers, calls and manager reports in one window with the CRM: Bitrix24, amoCRM/Kommo, 1C, or no CRM
+at all. This repository holds the client configuration for its hosted MCP server: connect ChatGPT, Claude, Gemini,
+VS Code (GitHub Copilot), Cursor, Codex or any other MCP client to your inbox.
 
 - **Server address:** `https://dialogs.tehprof.kz/mcp` (Streamable HTTP, hosted: nothing to install or run)
 - **Sign-in:** OAuth 2.1 in the browser, with dynamic client registration. No API key
@@ -75,11 +75,20 @@ Cline names the transport differently (`"type": "streamableHttp"`): see `llms-in
 
 ## What the service does
 
-- **WhatsApp** three ways: by QR code (unofficial, a number can be restricted), the official WhatsApp Business Platform
-  (Cloud API), or Coexistence, where the number keeps working in the WhatsApp Business app
-- **Calls**: WhatsApp calls in the CRM with history and recording; Telegram and MAX calls; ordinary telephony
-- **CRM**: Bitrix24 (Market app and robots), amoCRM/Kommo (tasks, Salesbot), 1C (chats and calls in the 1C window)
-- **Team**: roles and access per line, distribution of new conversations, templates, scheduled messages, analytics
+- **[AI bot](https://dialogs.tehprof.kz/help/ai-seller-bot/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme)** answers customers by your instructions, quotes the products you ticked, moves the CRM deal
+  and calls a person in when needed
+- **[AI help for the team](https://dialogs.tehprof.kz/help/turn-on-ai-for-lines/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme)**: suggested replies, translation, voice notes to text, call summaries. A person
+  sends the reply
+- **[Calls](https://dialogs.tehprof.kz/help/whatsapp-calls-crm/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme)**: WhatsApp, Telegram, MAX and your business phone number, with recording and missed calls in the
+  customer history
+- **[Messengers in one window](https://dialogs.tehprof.kz/help/workspace/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme)**: WhatsApp, Telegram and MAX, with roles, access per line and distribution of new
+  conversations. WhatsApp connects by QR code (unofficial, a number can be restricted), through the official WhatsApp
+  Business Platform (Cloud API), or with Coexistence, where the number keeps working in the WhatsApp Business app
+- **[Control for the manager](https://dialogs.tehprof.kz/help/analytics-team-work/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme)**: chats, calls and missed calls by person and period
+- **[Campaigns from Bitrix24](https://dialogs.tehprof.kz/help/bitrix24-whatsapp-campaigns/?lang=en&utm_source=github&utm_medium=mcp&utm_content=readme)**: an approved WhatsApp template goes from your official number to the segment
+  you choose
+- **CRM and your own software**: Bitrix24 (Market app and robots), amoCRM/Kommo (tasks, Salesbot), 1C (chats and calls in the
+  1C window), API and n8n
 - **Apps**: web, Windows, iPhone, iPad and Android. Interface in English, Russian and Kazakh
 - Instagram Direct and Facebook Messenger open to customers after Meta's app review
 
@@ -108,11 +117,13 @@ Current list with connection fees: [pricing.md](https://dialogs.tehprof.kz/prici
 
 ## Русский · Қазақша
 
-**WhatsApp, Telegram и MAX в Битрикс24, amoCRM и 1С**: переписка и звонки в карточке клиента. Подключите ChatGPT, Claude
+**ИИ-сервис для общения с клиентами**: бот отвечает сам, помогает сотрудникам, а чаты, звонки и отчёты лежат в одном окне
+с Битрикс24, amoCRM и 1С. WhatsApp, Telegram, MAX и телефон. Подключите ChatGPT, Claude
 или Gemini и спросите, кто ждёт ответа и кому перезвонить. [Сайт](https://dialogs.tehprof.kz/?utm_source=github&utm_medium=mcp&utm_content=readme) ·
 [Как подключить ИИ-помощника](https://dialogs.tehprof.kz/help/ai-assistants/?utm_source=github&utm_medium=mcp&utm_content=readme)
 
-**WhatsApp, Telegram және MAX Bitrix24, amoCRM және 1C ішінде**: хат алмасу мен қоңыраулар клиент карточкасында.
+**Клиенттермен сөйлесуге арналған ЖИ-сервис**: бот өзі жауап береді, қызметкерлерге көмектеседі, ал чаттар, қоңыраулар мен
+есептер Bitrix24, amoCRM және 1C бар бір терезеде. WhatsApp, Telegram, MAX және телефон.
 [Сайт](https://dialogs.tehprof.kz/?lang=kk&utm_source=github&utm_medium=mcp&utm_content=readme)
 
 ## Help
